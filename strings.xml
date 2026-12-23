@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">系统WLAN开关</string>
+    <string name="xposed_desc">为独立 UID 的系统应用在“应用信息 → 联网方式”中显示 WLAN 开关（共享 android.uid.system 的核心系统应用保持原样，避免整组断网）</string>
+</resources>
